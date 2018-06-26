@@ -35,13 +35,24 @@ coaps get (serversIp) <coapUri> (Con/NotCon) (payload)
 () opt
 
 ## Example for DTLS/CoAP Server
+
+### with PSK
 ```bash
 coaps start
 coaps set psk secretPSK Client_identity
-coaps resource test
+coaps resource time
 ```
+### with Certificate
+```bash
+coaps start (false)
+coaps set x509
+coaps resource time
+```
+* param false: optional, disables peer certificate validation.
 
 ## Example DTLS/CoAP Client (working e.g.)
+
+### with PSK
 ```bash
 coaps start
 coaps set psk secretPSK Client_identity
@@ -49,3 +60,12 @@ coaps connect 2001:620:190:ffa1::321
 coaps get time
 coaps disconnect
 ```
+### with Certificate
+```bash
+coaps start (false)
+coaps set x509
+coaps connect <server_ip>
+coaps get time
+coaps disconnect
+```
+* param false: optional, disables peer certificate validation.
