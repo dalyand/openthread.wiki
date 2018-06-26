@@ -63,7 +63,7 @@ coaps get (serversIp) <coapUri> (Con/NotCon) (payload)
 
 In this example the coap server is also the dtls server.
 The dtls server waits for incoming connection on coaps port 5684.
-The [Node 2](#complete-example-dtls/copa-client-(node-2)) below is able to connect to this coaps server. 
+The [Node 2](#complete-example-dtls-coap-client-node-2) below is able to connect to this coaps server. 
 
 > Note: Node 1 and Node 2 must use the same mode. Either PSK or Certificate based.   
 
@@ -97,7 +97,7 @@ coaps resource time
 ## Complete example DTLS/CoAP client (Node 2)
 
 In this example the coap client is also the dtls client.
-The dlts client can connect to an coaps server which is listen on coaps port 5684, e.g to the [Node 1](Complete-example-for-DTLS/CoAP-server-(Node-1)) above.
+The dlts client can connect to an coaps server which is listen on coaps port 5684, e.g to the [Node 1](#complete-example-for-dtls-coap-server-node-1) above.
 
 > Note: Node 1 and Node 2 must use the same mode. Either PSK or Certificate based.   
 
