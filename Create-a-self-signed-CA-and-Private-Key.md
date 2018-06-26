@@ -10,4 +10,4 @@ openssl ecparam -genkey -out myECKey.pem -name prime256v1 -noout
 ```bash
 openssl req -x509 -new -key myECKey.pem -out myX509Cert.pem -days 30
 ```
-* -days: validity of certificate
+* -days: validity time of certificate
