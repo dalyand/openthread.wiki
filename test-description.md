@@ -22,7 +22,7 @@ coaps set psk <yourPsk> <PskIdentifier>
 
  2b. set the private key and .X509 certificate stored in core/cli/x509_cert_key.hpp.
  
- > _optional_: add your [own](#Create-EC-Private-Key) X.509 certificate and private key to 'core/cli/x509_cert_key.hpp'.
+ > _optional_: add your [own](#create-ec-private-key) X.509 certificate and private key to 'core/cli/x509_cert_key.hpp'.
  
 ```bash
 coaps set x509
